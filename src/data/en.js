@@ -125,7 +125,7 @@ export const PORTFOLIO_DATA_EN = {
       subtitle: "The core technologies and frameworks utilized across my featured projects."
     },
     contact: {
-      title: "Contact Me",
+      title: "Visit my socials",
       subtitle: "Want to explore my work or see what I've been building? Take a look below!",
       discuss_title: "Take a look!",
       discuss_text: "I host all my active projects, codebases, and experiments on GitHub. Feel free to explore my repositories.",

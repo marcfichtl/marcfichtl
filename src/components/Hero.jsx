@@ -68,20 +68,14 @@ export default function Hero({ name, titles, github, ui }) {
           <span className="w-1 h-6 md:h-8 bg-indigo-500 ml-1.5 animate-pulse"></span>
         </motion.div>
 
-        {/* Styled Avatar SVG Placeholder */}
+        {/* Styled Avatar */}
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ type: 'spring', stiffness: 100, delay: 0.3 }}
           className="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto mb-8 border-2 border-indigo-500/20 bg-gradient-to-tr from-indigo-900/60 to-zinc-950 p-1 flex items-center justify-center shadow-lg relative group overflow-hidden"
         >
-          {/* Replace this div with <img src="/your-photo.png" alt="Avatar" className="w-full h-full object-cover rounded-full" /> */}
-          <div className="w-full h-full rounded-full bg-zinc-900 flex items-center justify-center relative overflow-hidden">
-            <Code2 className="w-12 h-12 md:w-16 md:h-16 text-indigo-400/30 group-hover:text-indigo-400/60 transition-colors" />
-            <div className="absolute bottom-2 font-mono text-[9px] text-zinc-600 group-hover:text-indigo-400/40 transition-colors select-none">
-              [avatar_placeholder]
-            </div>
-          </div>
+          <img src="/avatar.png" alt="Thats me" className="w-full h-full object-cover rounded-full" />
           <div className="absolute inset-0 rounded-full bg-indigo-500/5 group-hover:bg-indigo-500/0 transition-colors pointer-events-none"></div>
         </motion.div>
 
