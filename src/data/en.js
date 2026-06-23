@@ -43,7 +43,7 @@ export const PORTFOLIO_DATA_EN = {
   ],
   education: [
     {
-      role: "BSc. in Creative Computing",
+      role: "Bachelor Creative Computing",
       company: "University of Applied Sciences St. Pölten",
       duration: "2023 - Today",
       description: "Studying Creative Computing with focus on software development, game development, and user experience design.",

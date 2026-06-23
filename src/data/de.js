@@ -23,7 +23,7 @@ export const PORTFOLIO_DATA_DE = {
       role: "Software-Entwickler Praktikant",
       company: "FalkeMedia GmbH",
       duration: "Sept. 2025 - Nov. 2025",
-      description: "Pflichtpraktikum für die Fachhochschule. Unterstützung bei Automatisierungsprojekten, Webentwicklungsprojekten, Low-Code-Tools und Workflow-Optimierung.",
+      description: "Pflichtpraktikum für die Universität für Angewandte Wissenschaften. Unterstützung bei Automatisierungsprojekten, Webentwicklungsprojekten, Low-Code-Tools und Workflow-Optimierung.",
       website: "https://falkemedia.at"
     },
     {
@@ -43,7 +43,7 @@ export const PORTFOLIO_DATA_DE = {
   ],
   education: [
     {
-      role: "BSc. in Creative Computing",
+      role: "Bachelor Creative Computing",
       company: "Fachhochschule St. Pölten",
       duration: "2023 - Heute",
       description: "Studium Creative Computing mit Schwerpunkt auf Softwareentwicklung, Game Development und User Experience Design.",
