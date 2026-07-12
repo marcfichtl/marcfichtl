@@ -6,17 +6,24 @@ export const PORTFOLIO_DATA_EN = {
     github: "https://github.com/marcfichtl"
   },
   skills: [
+    // Frontend
+    { name: "HTML", category: "frontend" },
+    { name: "CSS", category: "frontend" },
+    { name: "JavaScript", category: "frontend" },
     { name: "React / Next.js", category: "frontend" },
     { name: "Tailwind CSS", category: "frontend" },
     { name: "Kotlin", category: "frontend" },
     { name: "Android SDK", category: "frontend" },
     { name: "Jetpack Compose", category: "frontend" },
-    { name: "Unity", category: "tools" },
-    { name: "C#", category: "tools" },
+    // Backend
     { name: "Room DB / SQL", category: "backend" },
+    // Tools
+    { name: "C#", category: "tools" },
+    { name: "Unity", category: "tools" },
     { name: "UI/UX Design & Figma", category: "tools" },
     { name: "Git & GitHub", category: "tools" },
-    { name: "AI / Agents", category: "tools" }
+    { name: "AI / Agents", category: "tools" },
+    { name: "Linux", category: "tools" }
   ],
   experience: [
     {

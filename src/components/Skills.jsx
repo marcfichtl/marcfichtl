@@ -11,7 +11,11 @@ import {
   PenTool,
   GitBranch,
   Bot,
-  Cpu
+  Cpu,
+  Hash,
+  Braces,
+  FileCode,
+  Paintbrush
 } from 'lucide-react';
 
 const SKILL_THEMES = {
@@ -30,6 +34,30 @@ const SKILL_THEMES = {
     hoverGlow: "group-hover:shadow-sky-500/10",
     bgGlow: "bg-sky-500/10",
     radialColor: "rgba(14,165,233,0.04)"
+  },
+  "HTML": {
+    Icon: FileCode,
+    iconColor: "text-orange-500",
+    hoverBorder: "group-hover:border-orange-500/25",
+    hoverGlow: "group-hover:shadow-orange-500/10",
+    bgGlow: "bg-orange-500/10",
+    radialColor: "rgba(249,115,22,0.04)"
+  },
+  "CSS": {
+    Icon: Paintbrush,
+    iconColor: "text-blue-500",
+    hoverBorder: "group-hover:border-blue-500/25",
+    hoverGlow: "group-hover:shadow-blue-500/10",
+    bgGlow: "bg-blue-500/10",
+    radialColor: "rgba(59,130,246,0.04)"
+  },
+  "JavaScript": {
+    Icon: Braces,
+    iconColor: "text-yellow-400",
+    hoverBorder: "group-hover:border-yellow-500/25",
+    hoverGlow: "group-hover:shadow-yellow-500/10",
+    bgGlow: "bg-yellow-500/10",
+    radialColor: "rgba(234,179,8,0.04)"
   },
   "Kotlin": {
     Icon: Code2,
@@ -64,7 +92,7 @@ const SKILL_THEMES = {
     radialColor: "rgba(244,63,94,0.04)"
   },
   "C#": {
-    Icon: Terminal,
+    Icon: Hash,
     iconColor: "text-violet-400",
     hoverBorder: "group-hover:border-violet-500/25",
     hoverGlow: "group-hover:shadow-violet-500/10",
@@ -101,6 +129,14 @@ const SKILL_THEMES = {
     hoverBorder: "group-hover:border-purple-500/25",
     hoverGlow: "group-hover:shadow-purple-500/10",
     bgGlow: "bg-purple-500/10",
+    radialColor: "rgba(168,85,247,0.04)"
+  },
+  "Linux": {
+    Icon: Terminal,
+    iconColor: "text-gray-400",
+    hoverBorder: "group-hover:border-gray-500/25",
+    hoverGlow: "group-hover:shadow-gray-500/10",
+    bgGlow: "bg-gray-500/10",
     radialColor: "rgba(168,85,247,0.04)"
   }
 };

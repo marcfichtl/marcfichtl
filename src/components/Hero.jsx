@@ -37,14 +37,14 @@ export default function Hero({ name, titles, github, ui }) {
       className="min-h-screen flex items-center justify-center px-4 pt-20 relative overflow-hidden"
     >
       <div className="max-w-4xl mx-auto text-center z-10">
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/5 text-indigo-400 text-xs font-semibold mb-6 tracking-wide uppercase"
         >
           <Sparkles className="w-3.5 h-3.5" /> {ui.badge}
-        </motion.div>
+        </motion.div> */}
 
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
