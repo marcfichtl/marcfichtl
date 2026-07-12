@@ -75,7 +75,7 @@ export default function Hero({ name, titles, github, ui }) {
           transition={{ type: 'spring', stiffness: 100, delay: 0.3 }}
           className="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto mb-8 border-2 border-indigo-500/20 bg-gradient-to-tr from-indigo-900/60 to-zinc-950 p-1 flex items-center justify-center shadow-lg relative group overflow-hidden"
         >
-          <img src="/avatar.png" alt="Thats me" className="w-full h-full object-cover rounded-full" />
+          <img src="/avatar_compressed.png" alt="Thats me" className="w-full h-full object-cover rounded-full" />
           <div className="absolute inset-0 rounded-full bg-indigo-500/5 group-hover:bg-indigo-500/0 transition-colors pointer-events-none"></div>
         </motion.div>
 
@@ -86,20 +86,20 @@ export default function Hero({ name, titles, github, ui }) {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <a
-            href={github}
-            target="_blank"
-            rel="noreferrer"
-            className="w-full sm:w-auto px-8 py-4 rounded-xl font-medium bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-lg shadow-indigo-500/20 hover:shadow-indigo-500/30 hover:brightness-110 transition-all flex items-center justify-center gap-2"
-            id="hero-contact-btn"
-          >
-            {ui.contact_me} <FolderGit2 className="w-4.5 h-4.5" />
-          </a>
-          <a
             href="#projects"
-            className="w-full sm:w-auto px-8 py-4 rounded-xl font-medium bg-zinc-900 text-zinc-100 border border-zinc-800 hover:bg-zinc-800 hover:border-zinc-700 transition-colors flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-8 py-4 rounded-xl font-medium bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-lg shadow-indigo-500/20 hover:shadow-indigo-500/30 hover:brightness-110 transition-all flex items-center justify-center gap-2"
             id="hero-projects-btn"
           >
             {ui.view_projects}
+          </a>
+          <a
+            href={github}
+            target="_blank"
+            rel="noreferrer"
+            className="w-full sm:w-auto px-8 py-4 rounded-xl font-medium bg-zinc-900 text-zinc-100 border border-zinc-800 hover:bg-zinc-800 hover:border-zinc-700 transition-colors flex items-center justify-center gap-2"
+            id="hero-contact-btn"
+          >
+            {ui.contact_me} <FolderGit2 className="w-4.5 h-4.5" />
           </a>
         </motion.div>
       </div>
