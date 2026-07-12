@@ -52,7 +52,7 @@ export const PORTFOLIO_DATA_DE = {
     {
       role: "Bachelor Creative Computing",
       company: "Fachhochschule St. Pölten",
-      duration: "2023 - Heute",
+      duration: "2023 - 2026",
       description: "Studium Creative Computing mit Schwerpunkt auf Softwareentwicklung, Game Development und User Experience Design.",
       website: "https://www.ustp.at"
     },
